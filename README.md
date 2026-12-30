@@ -1,59 +1,30 @@
-# Admin Panel (Showcase)
+<img src="images/products.jpg" alt="Product list with category, brand, price, stock and status" width="100%">
 
-Ürün, kategori ve temel içeriklerin yönetimi için geliştirilmiş bir **admin panel (dashboard)** uygulamasıdır.  
-Bu proje, gerçek hayatta kullanılan bir yönetim sisteminin **vitrin (showcase)** amaçlı özetini sunar.
+# Product admin panel
 
-> ⚠️ Bu repo vitrin amaçlıdır.  
-> Gerçek admin panel projesi, ticari ve güvenlik nedenleriyle **private** tutulmaktadır.
+**The screen behind a catalog of 1,505 products.**
 
----
+A new product arrives in the morning. Without a panel, somebody writes to a developer and waits. With this one, the company adds the photo, the category and the brand, and the product appears on every tablet and phone that opens the catalog.
 
-## Ne İşe Yarar?
+We built it for **Murat Toptan Baharat**, a spice and herb wholesaler in Türkiye, as the control room of their [digital product catalog](https://github.com/beratoprak/digital-catalog-showcase).
 
-- Ürün listeleme ve yönetim
-- Temel veri kontrolü (kategori, içerik vb.)
-- Yönetim ekranları (dashboard yaklaşımı)
-- Yönetici tarafı kullanıcı deneyimi
+## What the company does here alone
 
----
+- Adds and edits products, categories and brands
+- Uploads thousands of products in one go from Excel and a photo archive
+- Reads the notes the sales team writes beside the customer
+- Decides who can sign in
 
-## Kullanım Senaryosu
+<img src="images/dashboard.jpg" alt="Admin panel dashboard with products, categories, brands and users" width="100%">
 
-Bu admin panel; mobil uygulamalar veya web tabanlı sistemler için  
-ürün ve içerik yönetiminin **merkezi, hızlı ve kontrollü** bir şekilde yapılmasını sağlar.
+<sub>Screens from the first version of the panel.</sub>
 
-Yönetici kullanıcılar:
-- Verileri tek bir panel üzerinden görüntüler
-- İçerikleri günceller
-- Sistem durumunu dashboard ekranlarıyla takip eder
+## Code sample
+
+[`demo/demo/CategoriesPage.tsx`](demo/demo/CategoriesPage.tsx) shows how the category screen is put together in Next.js and TypeScript, with sample data. The production code is private.
 
 ---
 
-## Demo Code (Safe)
+**Do you wait for a developer to change a price?** [Tell us what you would like to manage yourself](https://eskizstudio.com.tr/en/contact) and we will build the screen for it.
 
-Bu repoda yer alan demo kodlar, gerçek admin panelde kullanılan yapıların  
-**vitrin amaçlı sadeleştirilmiş ve güvenli örnekleridir**.
-
-- Fake (dummy) data kullanılmıştır  
-- Private servisler ve backend bağlantıları çıkarılmıştır  
-- Amaç, **mimari yaklaşımı ve ekran mantığını** göstermektir  
-Örnek kategori yönetimi ekranı: `demo/CategoriesPage.tsx` 
-
-## Screenshots
-
-Aşağıda admin panel dashboard ekranına ait örnek görseller yer almaktadır.
-
-![Dashboard – Genel Görünüm](https://github.com/beratoprak/admin-panel-showcase/blob/main/adminpanel.jpg?raw=true)
-
-![Dashboard – Detaylı Yönetim Ekranı](https://github.com/beratoprak/admin-panel-showcase/blob/main/adminpanel2.jpg?raw=true)
-
----
-
-## Not
-
-Bu repo, teknik detayların tamamını paylaşmak yerine:
-- **gerçek proje deneyimini**
-- **ekran yapısını**
-- **ürün geliştirme yaklaşımını**
-
-göstermeyi hedefleyen bir vitrin çalışmasıdır.
+<sub>Designed and built by <a href="https://eskizstudio.com.tr/en">Eskiz Studio</a>.</sub>
