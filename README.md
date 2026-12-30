@@ -25,6 +25,6 @@ We built it for **Murat Toptan Baharat**, a spice and herb wholesaler in Türkiy
 
 ---
 
-**Do you wait for a developer to change a price?** [Tell us what you would like to manage yourself](https://eskizstudio.com.tr/en/contact) and we will build the screen for it.
+**Do you wait for a developer to change a price?** [Tell us what you would like to manage yourself](https://www.upwork.com/freelancers/~01173dcceb88afa222) and we will build the screen for it.
 
-<sub>Designed and built by <a href="https://eskizstudio.com.tr/en">Eskiz Studio</a>.</sub>
+<sub>Designed and built by Eskiz Studio.</sub>
